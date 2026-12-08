@@ -142,6 +142,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2256-minimum-average-difference) |
 | [2747-count-zero-request-servers](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2747-count-zero-request-servers) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -565,6 +566,7 @@
 | ------- |
 | [1140-stone-game-ii](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/1248-count-number-of-nice-subarrays) |
+| [2256-minimum-average-difference](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3904-smallest-stable-index-ii) |
 ## Zero-Sum Game
