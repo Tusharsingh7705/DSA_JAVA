@@ -172,6 +172,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3731-find-missing-elements) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3875-construct-uniform-parity-array-i) |
@@ -234,6 +235,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3524-find-x-value-of-array-i](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3524-find-x-value-of-array-i) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Greedy
 |  |
