@@ -384,6 +384,7 @@
 | [0062-unique-paths](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/0096-unique-binary-search-trees) |
+| [0319-bulb-switcher](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0877-stone-game](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/0877-stone-game) |
@@ -718,4 +719,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
