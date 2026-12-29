@@ -175,6 +175,7 @@
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -253,6 +254,7 @@
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Greedy
@@ -432,6 +434,7 @@
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Combinatorics
@@ -468,6 +471,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -480,6 +484,7 @@
 |  |
 | ------- |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -564,6 +569,7 @@
 | [0210-course-schedule-ii](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/0210-course-schedule-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Tusharsingh7705/DSA_JAVA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Shortest Path
 |  |
 | ------- |
